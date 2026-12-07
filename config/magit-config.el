@@ -36,6 +36,8 @@
   (magit-clone-default-directory "~/Repos/")
   (magit-auto-revert-mode t)
   (magit-tramp-pipe-stty-settings 'pty)
+  ;; Show per-word differences, once we select/refine the diff to that hunk.
+  (magit-diff-refine-hunk t)
   :config
   ;; Have every magit-status buffer show all worktrees for that repo.
   (magit-add-section-hook 'magit-status-sections-hook
