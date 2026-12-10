@@ -205,7 +205,7 @@ karl@hallsby.com
             :match-func (lambda (msg)
                           (when msg
                             (string-prefix-p "/Northwestern" (mu4e-message-field msg :maildir))))
-            :vars '((user-full-name . "Karl Hallsby") ;; My full name is set in personal-info
+            :vars '((user-full-name . "Raven Hallsby") ;; My full name is set in personal-info
                     (user-mail-address . "karlhallsby2027@u.northwestern.edu")
                     ;; Although personal email address set in personal-info, need to reset it
                     ;; when I change contexts in mu4e
@@ -213,14 +213,14 @@ karl@hallsby.com
                     (mu4e-refile-folder . "/Northwestern/Refile")
                     (mu4e-sent-folder . "/Northwestern/Sent")
                     (mu4e-drafts-folder . "/Northwestern/Drafts")
-                    (mu4e-compose-signature . "Karl Hallsby
+                    (mu4e-compose-signature . "Raven Hallsby
 PhD Computer Engineering 2027
 Northwestern University
 Mudd Library, Room 3301
 https://raven.hallsby.com
 
 Contact:
-kgh@u.northwestern.edu")))))
+raven@u.northwestern.edu")))))
 
   ;; Install frequent queries as "bookmarks", bound to a key in mu4e's main
   ;; dispatch page.
